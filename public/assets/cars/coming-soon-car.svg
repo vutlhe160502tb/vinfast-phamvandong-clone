@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Coming soon car poster</title>
+  <desc id="desc">A VinFast-style coming soon vehicle poster placeholder.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.48" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8dde3" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#eef2f6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#d8dde3" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 0h1200v675H0z" fill="#fff" opacity="0.03"/>
+  <ellipse cx="600" cy="488" rx="420" ry="48" fill="#000" opacity="0.45" filter="url(#softShadow)"/>
+  <ellipse cx="600" cy="508" rx="520" ry="28" fill="url(#floor)"/>
+  <g transform="translate(164 212)">
+    <path d="M74 210c28-66 81-122 157-144 92-27 222-35 356-18 83 10 160 39 225 82l76 50c30 20 48 54 48 90v33H20v-30c0-34 21-53 54-63Z" fill="#f8fafc"/>
+    <path d="M102 206c45-63 108-103 194-116 88-14 197-16 314-2 62 7 115 28 159 61l61 45-728 12Z" fill="#dbe3eb"/>
+    <path d="M302 93c-53 15-93 48-122 94h212l23-108c-39 2-77 7-113 14Z" fill="#172033"/>
+    <path d="M447 78l-23 109h251c-38-55-82-85-138-99-29-7-59-10-90-10Z" fill="#121a2a"/>
+    <path d="M685 118c42 16 79 40 112 72l-88-5c-18-29-38-51-61-67h37Z" fill="#172033"/>
+    <path d="M58 272h846" stroke="#cbd5e1" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="232" cy="286" r="78" fill="#0f172a"/>
+    <circle cx="232" cy="286" r="45" fill="#64748b"/>
+    <circle cx="232" cy="286" r="22" fill="#e2e8f0"/>
+    <circle cx="734" cy="286" r="78" fill="#0f172a"/>
+    <circle cx="734" cy="286" r="45" fill="#64748b"/>
+    <circle cx="734" cy="286" r="22" fill="#e2e8f0"/>
+    <path d="M87 222h791" stroke="#94a3b8" stroke-width="7" stroke-linecap="round" opacity="0.72"/>
+    <path d="M817 195h86c18 0 32 14 32 32v26H844c-22 0-40-18-40-40 0-10 4-18 13-18Z" fill="#ef4444"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="116" font-size="54" font-weight="800" letter-spacing="7">COMING SOON</text>
+    <text x="600" y="164" font-size="20" font-weight="700" letter-spacing="4" opacity="0.72">VINFAST MODEL</text>
+  </g>
+</svg>
